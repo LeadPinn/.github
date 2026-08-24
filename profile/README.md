@@ -1,15 +1,33 @@
 <div align="center">
-  <h1>LeadPinn</h1>
-  <p><strong>We don't filter molecules. We design them.</strong></p>
-  <p><a href="https://www.leadpinn.com">www.leadpinn.com</a></p>
+  <img src="./assets/logo.png" alt="LeadPinn" width="220"><br><br>
+  <em>We don't filter molecules. We design them.</em><br>
+  <sub>Most generate possibilities. We generate viability.</sub>
+  <br><br>
+  <a href="https://www.leadpinn.com">www.leadpinn.com</a>
 </div>
 
-## Who we are
+<br>
 
-LeadPinn is a computational drug discovery company that uses **proprietary generative AI** to design pharmaceutical molecules. Instead of generating large numbers of compounds and filtering them afterward, we design molecules from the ground up so each candidate satisfies binding affinity, physicochemistry, ADMET (Absorption, Distribution, Metabolism, Excretion, and Toxicity), and synthesizability simultaneously — going from a biological target to thousands of hits in days.
+Traditional drug discovery filters molecules after the fact — generate broadly, then throw away what doesn't survive ADMET, synthesis, or affinity screening. We build the constraints in from the first atom, so every candidate is already viable by the time it leaves the model.
 
-Our models are physics-grounded, built on four custom neural networks trained from scratch (not fine-tuned) with target-specific reinforcement learning — unlike traditional approaches that rely on statistical correlations. Our process spans the full discovery funnel, from early computational phases through experimental validation, including candidates synthesized and tested against Chagas and Leishmaniasis.
+Four custom neural networks, trained from scratch and specialized per target with reinforcement learning, take a biological target to thousands of hits in days — each one satisfying, simultaneously:
 
-## Issues or support
+| | Constraint | What it guarantees |
+|---|---|---|
+| <img src="./assets/icons/target.svg" width="20" height="20"> | **Binding affinity** | The molecule actually engages the target |
+| <img src="./assets/icons/flask-conical.svg" width="20" height="20"> | **Physicochemistry** | Physically realistic, drug-like properties |
+| <img src="./assets/icons/shield-check.svg" width="20" height="20"> | **ADMET** | Viable absorption, metabolism, and toxicity profile |
+| <img src="./assets/icons/test-tube.svg" width="20" height="20"> | **Synthesizability** | A lab can actually make the thing |
 
-For bug reports or help, reach out to **[support@leadpinn.com](mailto:support@leadpinn.com)**.
+No statistical shortcuts, no post-hoc filtering — physics-grounded models the whole way through.
+
+<img src="./assets/icons/microscope.svg" width="16" height="16" align="left" style="margin-right:6px"> We've already taken candidates out of the computer and into the lab, synthesizing and testing molecules against Chagas and Leishmaniasis.
+
+<br clear="left">
+<br>
+
+<div align="center">
+
+<img src="./assets/icons/mail.svg" width="16" height="16" valign="middle"> **Need help or found a bug?** → [support@leadpinn.com](mailto:support@leadpinn.com)
+
+</div>
